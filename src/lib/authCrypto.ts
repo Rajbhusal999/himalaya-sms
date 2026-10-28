@@ -1,13 +1,18 @@
 import { supabase } from "@/lib/supabase/client";
 import * as OTPAuth from "otpauth";
+import bcrypt from "bcryptjs";
 
-export const DEFAULT_ADMIN_PASSWORD = "RJAryan@986107";
+// Removed hard‑coded admin password. Use an environment variable for seeding.
+// const DEFAULT_ADMIN_PASSWORD = "RJAryan@986107"; // <-- deprecated
 const SALT = "_shbs_secure_salt_2083";
 
 /**
  * Computes a secure SHA-256 cryptographic hash of a password with salt.
  */
-export async function hashPassword(password: string): Promise<string> {
+/*
+ * Legacy SHA‑256 hash (kept for backward compatibility where needed).
+ */
+export async function hashPasswordSHA256(password: string): Promise<string> {
   const encoder = new TextEncoder();
   const data = encoder.encode(password + SALT);
   const hashBuffer = await crypto.subtle.digest("SHA-256", data);
@@ -16,40 +21,56 @@ export async function hashPassword(password: string): Promise<string> {
 }
 
 /**
- * Retrieves the stored SHA-256 password hash from Supabase database.
- * Defaults to the hash of DEFAULT_ADMIN_PASSWORD if not yet updated.
+ * Bcrypt‑based password hash used for admin, teachers, and accountants.
+ * The salt rounds are set to 12 for a good security‑performance trade‑off.
+ */
+export async function hashPasswordBcrypt(password: string): Promise<string> {
+  const saltRounds = 12;
+  const hash = await bcrypt.hash(password, saltRounds);
+  return hash;
+}
+
+/**
+ * Verify a bcrypt password against a stored hash.
+ */
+export async function verifyPasswordBcrypt(hash: string, input: string): Promise<boolean> {
+  return bcrypt.compare(input, hash);
+}
+
+/**
+ * Retrieves the stored bcrypt password hash for the admin account.
+ * If no hash exists, the function throws – the admin must be seeded via the
+ * `scripts/seed-admin.mjs` script which reads `process.env.ADMIN_PASSWORD`.
  */
 export async function getStoredAdminPasswordHash(): Promise<string> {
-  try {
-    const { data, error } = await supabase
-      .from("admin_credentials")
-      .select("password_hash")
-      .eq("id", "admin_account")
-      .single();
+  const { data, error } = await supabase
+    .from("admin_credentials")
+    .select("password_hash")
+    .eq("id", "admin_account")
+    .single();
 
-    if (data && data.password_hash && !error) {
-      return data.password_hash;
-    }
-  } catch (e) {
-    console.warn("Could not fetch admin password hash from Supabase, using default.", e);
+  if (error) {
+    throw new Error("Admin credentials not found. Run the seed script.");
   }
-  return await hashPassword(DEFAULT_ADMIN_PASSWORD);
+  if (!data || !data.password_hash) {
+    throw new Error("Admin password hash missing. Run the seed script.");
+  }
+  return data.password_hash;
 }
 
 /**
  * Verifies an entered password against the stored SHA-256 password hash.
  */
 export async function verifyAdminPassword(inputPassword: string): Promise<boolean> {
-  const inputHash = await hashPassword(inputPassword);
   const storedHash = await getStoredAdminPasswordHash();
-  return inputHash === storedHash;
+  return verifyPasswordBcrypt(storedHash, inputPassword);
 }
 
 /**
- * Updates the admin password in Supabase database by storing only its cryptographic hash.
+ * Updates the admin password in Supabase database using bcrypt.
  */
 export async function updateAdminPasswordHash(newPassword: string): Promise<boolean> {
-  const newHash = await hashPassword(newPassword);
+  const newHash = await hashPasswordBcrypt(newPassword);
   const payload = {
     id: "admin_account",
     password_hash: newHash,
