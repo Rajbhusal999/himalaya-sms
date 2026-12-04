@@ -1,0 +1,4 @@
+id,student_name,dob,gender,father_name,mother_name,guardian_name,guardian_contact,address,previous_school,applied_class,status,created_at
+baaeefd1-c7f1-4c5e-8be6-e13f7260fb2e,Ram Sharma,2060-03-02,Male,Beni Bahadur Kumal,Sunita Kumari Raya,Sunita,9861079061,"Khairahani-1, Chitwan",Shree Janata Aadharbhut Vidhyalaya,7,Reviewed,2026-07-14T15:11:48.56068+00:00
+342550b0-e8cd-4cd4-a65f-c2e5d412936b,raj,2003-02-12,Female,gdhfgd,Isha Simkhada,Ram,9876767676,sghfgdshf,hdgfhdfg,1,Reviewed,2026-07-21T07:15:39.73821+00:00
+225627d7-04c7-4e86-aeaf-b9a0a972d218,Bishnu Neupane ,2060/03/01,Male,Raj----,5676657,5646456,0000000000000,tanhau,@#244,8,Pending,2026-07-21T16:32:18.759022+00:00

@@ -1,0 +1,70 @@
+id,subject_name,subject_code,class,credit_hour,has_written,has_oral
+21e4be05-14db-447b-b4b5-08bbc8495687,English,ENG,,,true,true
+0863f3d6-ce19-4220-aa71-768e6b75e3e8,Mathematics,MATH,,,true,true
+49f5f501-19e7-4868-a9c7-8b1584e81363,Science,SCI,,,true,true
+845b2012-af83-41e9-a514-8a9c957462be,Social Studies,SOC,,,true,true
+5f20d659-ea86-4725-b039-453fe47c90c1,Nepali,NEP,,,true,true
+90aa364d-3701-40e4-9624-32a7b97a6765,Nepali,NEP6,6,5,true,true
+1ae18eb2-b553-4065-b7b0-a422cfc8e5b8,English,ENG6,6,5,true,true
+5843cd8d-f679-4960-9f0e-1b63737f6c37,Mathematics,MAT6,6,5,true,true
+d1c5de01-2126-4ac0-9bc5-1e57a9ecfc88,Science and Technology,SCT6,6,5,true,true
+c67f55b9-649e-4b92-af0c-721631b423a6,Social Studies and Human Value Education,SOC6,6,5,true,true
+7c9ae4c9-f4e9-4e42-a1fb-439b403735bf,Health Physical and Creative Arts,HPC6,6,3,true,true
+0b849539-ef79-4f3d-813d-b28250343879,"Our Bharatpur, Our Pride",LOC6,6,4,true,true
+0cb36686-517d-4c27-9222-6b94af39f79f,Nepali,NEP7,7,5,true,true
+5c7f6eea-4b31-45af-98d3-6a4139b2ba33,English,ENG7,7,5,true,true
+9484da22-c191-4530-a669-3b0768714c4a,Mathematics,MAT7,7,5,true,true
+24b44290-92d3-456e-9d1c-cb3787c5bca5,Science and Technology,SCT7,7,5,true,true
+5e54cbdb-22a6-4196-9e5d-3005443b9ec8,Social Studies and Human Value Education,SOC7,7,5,true,true
+e344eb27-257f-4f4d-8727-e3ec8567ab43,Health Physical and Creative Arts,HPC7,7,3,true,true
+fb2a38b7-44c7-4e49-8ab5-e843d5c71fe7,"Our Bharatpur, Our Pride",LOC7,7,4,true,true
+dea3ab46-2c26-40a8-90aa-b45d6fbbdd95,Nepali,NEP8,8,5,true,true
+bea2f567-10b7-48e0-ab1e-e70854e4d092,English,ENG8,8,5,true,true
+79a41b0e-b6c6-4046-9040-b8916b2f3358,Mathematics,MAT8,8,5,true,true
+a0d3b4c6-1405-4c21-996a-95b01cf1a87e,Science and Technology,SCT8,8,5,true,true
+817876dc-c988-4315-9664-497703a023fc,Social Studies and Human Value Education,SOC8,8,5,true,true
+e29103e7-f6b7-41f4-9114-db83d5d4ae8a,Health Physical and Creative Arts,HPC8,8,3,true,true
+cb09120f-9f32-4e2e-a035-cc240d1af687,"Our Bharatpur, Our Pride",LOC8,8,4,true,true
+e2434e4d-9003-40cc-808e-2cc0b938a606,Nepali,NEP5,5,5,true,true
+a3264910-dfcf-4ac6-be30-e48c953f4c6d,English,ENG5,5,5,true,true
+d725f2e5-e12f-4330-8407-cb6209cd60eb,Mathematics,MAT5,5,5,true,true
+ff630a4c-67ca-44f7-a831-6df01f9a49dd,Science and Technology,SCT5,5,5,true,true
+89d3b9a9-9ccf-440a-a16f-25f5494d02ab,Social Studies and Human Value Education,SOC5,5,5,true,true
+76121c4d-a9e0-4108-a428-2c978af72562,Health Physical and Creative Arts,HPC5,5,3,true,true
+4370598c-fd6f-4a0b-854c-e4747e630311,"Our Bharatpur, Our Pride",LOC5,5,4,true,true
+b5f2b7ef-4376-462a-a6e2-780b3a48b2c3,Nepali,NEP4,4,5,true,true
+84bb29ee-e59d-4e05-b977-e1d284418af0,English,ENG4,4,5,true,true
+bb89d9fe-33a4-4cb7-9312-1233f6689527,Mathematics,MAT4,4,5,true,true
+69a5e65c-f948-43fe-bd94-a65d768aee28,Science and Technology,SCT4,4,5,true,true
+121c008c-2e4a-4244-8f7f-d27763149c0e,Social Studies and Human Value Education,SOC4,4,5,true,true
+e4f07777-eda4-4e49-9516-69746d2aeafc,Health Physical and Creative Arts,HPC4,4,3,true,true
+c9af5c97-afc1-4768-811d-f63b7c7dee68,"Our Bharatpur, Our Pride",LOC4,4,4,true,true
+47260801-4722-4a93-8687-1fe5437ecba2,OPT. I Computer Science,OPT,4,,true,true
+28c826af-0a21-4ec3-90c5-84b0e1e7d37c,OPT. I Computer Science,OPT,5,,true,true
+4aafef65-dd62-4bfd-b062-282f8f7c0d60,OPT. I Computer Science,OPT,6,,true,true
+e54ab763-6c34-4b73-aa45-a7669edb8a11,Nepali,NEP1,1,5,true,true
+7e5f7eb2-2e0f-4ee7-8250-869cd8cb79c7,English,ENG1,1,4,true,true
+af249490-5f0d-4d71-923d-2a67137fdff9,Mathematics,MAT1,1,4,true,true
+d736cdc4-b877-4dbb-bbf0-bac3c15c7dc8,Hamro Serofero,OSU1,1,8,true,true
+75731cf8-b18f-498f-8f84-b4eced4dd74a,"Our Bharatpur, Our pride",LOC1,1,5,true,true
+101ca08e-c0ea-4bd0-8e76-a195cb49a31c,OPT. I English,OPT,1,,true,true
+2ecfe33b-064e-42f3-8500-b1b5e0f99aa6,Nepali,NEP2,2,5,true,true
+69b47b4d-df40-4522-9827-e7949e4bf922,English,ENG2,2,4,true,true
+4692ff05-a535-49c5-a2eb-72c34f148727,Mathematics,MAT2,2,4,true,true
+1cba3ec3-19e4-4e01-9d9a-086e8c77c69c,Hamro Serofero,OSU2,2,8,true,true
+48d1266f-d5aa-4a48-b445-924083077e8e,"Our Bharatpur, Our Pride",LOC2,2,5,true,true
+7a17df6e-876b-4e52-8032-837795871723,OPT. I English,OPT,2,,true,true
+56045d0c-caf2-4034-89c4-6ad99ee9c8ba,Nepali,NEP3,3,5,true,true
+dd62857b-8db4-4427-8967-1880d4a82e3b,English,ENG3,3,4,true,true
+9bc3bf95-8df4-4f5d-80f1-c98e23ca3591,Mathematics,MAT3,3,4,true,true
+8a42e3fe-7832-4e73-b6f5-09bf6f8bd0e9,Hamro Serofero,OSU3,3,8,true,true
+e8edb05f-2b2e-4bad-a667-42788f2a4750,"Our Bharatpur, Our Pride",LOC3,3,5,true,true
+84931f3b-83be-42b6-8c1e-7661a149dbc3,OPT. I Englsih,OPT,3,,true,true
+3e2314b6-7cc7-44ea-b250-a01a85a5ce95,Nepali,NEPN,Nursery,,true,true
+082226a1-c920-4d0e-ba39-ded2995b8ad4,English,ENGN,Nursery,,true,true
+e2c5e862-177b-4794-b812-e8df44bb1dad,Mathematics,MATN,Nursery,,true,false
+6c106533-e9ce-410c-88a5-a2d4afd1e893,Creative Arts,CARN,Nursery,,true,false
+b1d9d399-deec-4389-b8c5-4549d56960d2,Nepali,NEPK,KG,,true,true
+00b60ebd-61c7-4713-9ae5-4f45a466e7ec,English,ENGK,KG,,true,true
+5d1eb56f-bf11-43d9-b59c-a5183025b7f9,Mathematics,MATHK,KG,,true,false
+5605f493-3144-4da5-840c-b5c4a8ab46af,Science and Technology,SCTK,KG,,true,false

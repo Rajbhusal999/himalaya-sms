@@ -1,0 +1,28 @@
+id,class,exam_term,subject,exam_date,shift,exam_time,created_at
+d51bc30c-abe6-45ea-b347-dfc49ac43405,1,First terminal exam,Nepali,2083-03-32,Morning,,2026-07-15T04:04:14.307442+00:00
+75fe05ce-c98b-460c-aaa6-ca2afc59f580,1,First terminal exam,Math,2083-04-01,Morning,,2026-07-15T04:04:14.307442+00:00
+975c1efc-baf7-4b9e-b618-588a52451763,1,First terminal exam,Hamro Serofero,2083-04-04,Morning,,2026-07-15T04:04:14.307442+00:00
+16d78de6-55d5-4dae-8428-ff010ea52bf7,1,First terminal exam,English,2083-04-05,Morning,,2026-07-15T04:04:14.307442+00:00
+d0a8e3c0-11d3-4bea-a276-4bb78e84016d,1,First terminal exam,Local,2083-04-06,Morning,,2026-07-15T04:04:14.307442+00:00
+97649eb7-aecb-438f-90f9-bbda0b1394b4,1,First terminal exam,English I,2083-04-07,Morning,,2026-07-15T04:04:14.307442+00:00
+f764f64a-1ead-4b09-881b-696eac25768c,8,First terminal exam,Science,2083-03-32,Morning,10:10-12:10,2026-07-15T05:10:59.270137+00:00
+0fa41c88-c317-4200-885f-6afd40a2d5e4,8,First terminal exam,Nepali,2083-04-01,Morning,10:10-12:10,2026-07-15T05:10:59.270137+00:00
+d326b9d8-0fd0-484e-af69-d59d5b976160,8,First terminal exam,Mathematics,2083-04-04,Morning,10:10-12:10,2026-07-15T05:10:59.270137+00:00
+ff8e9759-981f-4eb0-a25e-c8b8c11a8c69,8,First terminal exam,English,2083-04-05,Morning,10:10-12:10,2026-07-15T05:10:59.270137+00:00
+93445150-398c-45f2-b1b4-e43ff35dc3eb,8,First terminal exam,Social,2083-04-06,Morning,10:10-12:10,2026-07-15T05:10:59.270137+00:00
+99eb854f-c466-444a-a986-06299300115e,8,First terminal exam,Local,2083-04-07,Morning,10:10-12:10,2026-07-15T05:10:59.270137+00:00
+1cfbd200-5152-4fac-af4d-514a5bd93b7f,8,First terminal exam,HPC,2083-04-08,Morning,10:10-12:10,2026-07-15T05:10:59.270137+00:00
+a1a4fa4b-ef6e-4ad1-aa04-bcadccfd85e0,6,First terminal exam,Science,2083-03-32,Morning,10:10-12:10,2026-07-15T08:58:31.117632+00:00
+21dafa78-e6dd-4527-9d61-9ace078cd1b6,6,First terminal exam,Social,2083-04-01,Morning,10:10-12:10,2026-07-15T08:58:31.117632+00:00
+d666c128-f4ff-4381-b3c6-687fc948d6db,6,First terminal exam,Mathematics,2083-04-04,Morning,10:10-12:10,2026-07-15T08:58:31.117632+00:00
+4223309b-153e-478f-a163-773b96f229e6,6,First terminal exam,Nepali,2083-04-05,Morning,10:10-12:10,2026-07-15T08:58:31.117632+00:00
+28174739-d963-4196-8e83-02c04445c1e0,6,First terminal exam,English,2083-04-06,Morning,10:10-12:10,2026-07-15T08:58:31.117632+00:00
+8e39c040-4c63-4ba9-b4ea-adade3e88967,6,First terminal exam,Local,2083-04-07,Morning,10:10-12:10,2026-07-15T08:58:31.117632+00:00
+b6b80a08-1cbf-4561-bac6-9ab05eea2730,6,First terminal exam,HPC,2083-04-08,Morning,10:10-12:10,2026-07-15T08:58:31.117632+00:00
+ed5e00f3-9c85-4e20-bd8f-4f3ca204720f,7,First terminal exam,Mathematics,2083-03-32,Morning,10:10-12:10,2026-07-15T08:59:47.673333+00:00
+64c2a870-54ec-45b8-a428-1089548b664b,7,First terminal exam,English,2083-04-01,Morning,10:10-12:10,2026-07-15T08:59:47.673333+00:00
+8a6b49e3-eafd-43cc-8bf0-dbba971a45d7,7,First terminal exam,Science,2083-04-04,Morning,10:10-12:10,2026-07-15T08:59:47.673333+00:00
+67f4ecec-3665-42e3-bdae-cd635e4717fb,7,First terminal exam,Social,2083-04-05,Morning,10:10-12:10,2026-07-15T08:59:47.673333+00:00
+cd05d798-d63c-433e-a9ad-a47cdad3bedd,7,First terminal exam,Nepali,2083-04-06,Morning,10:10-12:10,2026-07-15T08:59:47.673333+00:00
+d913cd88-c24f-4b62-800e-3458acd9299d,7,First terminal exam,HPC,2083-04-07,Morning,10:10-12:10,2026-07-15T08:59:47.673333+00:00
+dd2b13f6-6074-41d2-8350-6069dbfa6084,7,First terminal exam,Local,2083-04-08,Morning,10:10-12:10,2026-07-15T08:59:47.673333+00:00
