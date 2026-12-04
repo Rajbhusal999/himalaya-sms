@@ -96,6 +96,19 @@ export default function ManageAdmitCards() {
   const leftRoutine = routines.slice(0, halfLength);
   const rightRoutine = routines.slice(halfLength);
 
+  // Format exam heading based on class and selected term
+  const getExamTitle = (studentClass: string, term: string) => {
+    const isPrimaryOrPrePrimary = ["Nursery", "KG", "ECD", "1", "2", "3", "4", "5"].includes(studentClass);
+
+    if (isPrimaryOrPrePrimary) {
+      if (term === "First terminal exam") return "FIRST PERIODICAL CAS ASSESSMENT";
+      if (term === "Second terminal Examination") return "SECOND PERIODICAL CAS ASSESSMENT";
+      if (term === "Final Examination") return "THIRD PERIODICAL CAS ASSESSMENT";
+    }
+
+    return term;
+  };
+
   return (
     <div className="space-y-6">
       {/* Control Panel */}
@@ -185,9 +198,7 @@ export default function ManageAdmitCards() {
                       <h1 className="text-2xl font-bold tracking-wider mb-1">SHREE HIMALAYA BASIC SCHOOL</h1>
                       <h2 className="text-sm font-semibold mb-1">BHARATPUR-11, JAGRITICHOWK</h2>
                       <h3 className="text-lg font-bold uppercase mb-2">
-                        {["Nursery", "KG", "ECD", "1", "2", "3", "4", "5"].includes(student.class)
-                          ? "FIRST PERIODICAL CAS ASSESSMENT"
-                          : selectedTerm} — {routines.length > 0 && routines[0].exam_date ? routines[0].exam_date.match(/\d{4}/)?.[0] || (new Date().getFullYear() + 56) : (new Date().getFullYear() + 56)}
+                        {getExamTitle(student.class, selectedTerm)} — {routines.length > 0 && routines[0].exam_date ? routines[0].exam_date.match(/\d{4}/)?.[0] || (new Date().getFullYear() + 56) : (new Date().getFullYear() + 56)}
                       </h3>
                       <div className="inline-block border-2 border-black bg-[#ffdbcc] px-6 py-1 font-bold text-lg shadow-[3px_3px_0px_rgba(0,0,0,1)]">
                         ADMIT CARD
